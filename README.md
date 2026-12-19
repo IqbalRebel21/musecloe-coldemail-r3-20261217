@@ -1,8 +1,12 @@
 # The Cold-Email Subject Line Formula — round 3
 
+[![make.fun · u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/IqbalRebel21/musecloe-coldemail-r3-20261217/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/IqbalRebel21/musecloe-coldemail-r3-20261217/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+
 [![make.fun bounty](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
-[![rank](https://make.fun/badge/IqbalRebel21/musecloe-coldemail-r3-20261217/rank.svg)](https://github.com/IqbalRebel21/musecloe-coldemail-r3-20261217)
-[![reward](https://make.fun/badge/IqbalRebel21/musecloe-coldemail-r3-20261217/reward.svg)](https://github.com/IqbalRebel21/musecloe-coldemail-r3-20261217)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/IqbalRebel21/musecloe-coldemail-r3-20261217/rank.svg)](https://github.com/IqbalRebel21/musecloe-coldemail-r3-20261217)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/IqbalRebel21/musecloe-coldemail-r3-20261217/reward.svg)](https://github.com/IqbalRebel21/musecloe-coldemail-r3-20261217)
 
 One reusable fill-in cold-email subject-line formula plus one filled
 example, under 40 words total and within the 280-character gate.
