@@ -1,0 +1,1 @@
+Formula: [Name], [observable friction] — I drafted [tiny fix]; send it? / Example: Maya, Northwind hides shipping until checkout — I drafted a one-line shipping-cost banner; send it?
